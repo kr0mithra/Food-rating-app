@@ -1,0 +1,1 @@
+this is an app about food reviews of foods at collage canteen. It helps students and aswell as cooks who cook the food. By using reviews students can select the tasty food and by seeing reviews cooks can improve their cooking
