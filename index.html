@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>College Canteen Food Rating</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app-container">
+  <!-- Login Page -->
+  <div id="login-page">
+    <h2>Login</h2>
+    <input type="text" id="username-input" placeholder="Enter your student name" autocomplete="off" />
+    <button id="login-button">Enter</button>
+  </div>
+
+  <!-- Rating Page -->
+  <div id="rating-page">
+    <div id="user-greeting"></div>
+    <h2>Rate The Food</h2>
+
+    <div id="food-list">
+      <!-- Food items injected by JS -->
+    </div>
+
+    <h2>All Ratings</h2>
+    <ul id="ratings-list"></ul>
+
+    <button id="logout-button">Logout</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
